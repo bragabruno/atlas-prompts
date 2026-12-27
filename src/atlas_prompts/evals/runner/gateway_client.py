@@ -18,7 +18,7 @@ Usage (offline / testing)
 
 Wire-format
 -----------
-The client follows the OpenAI-compatible shape exposed by the Atlas gateway:
+The client follows the OpenAI-compatible shape exposed by the Document Research gateway:
 
 POST /v1/chat/completions
     body: {"model": str, "messages": [...], "temperature": float, ...}
@@ -103,7 +103,7 @@ class EmbeddingResponse(BaseModel):
 
 @runtime_checkable
 class GatewayClient(Protocol):
-    """Minimal typed interface for calling the Atlas gateway.
+    """Minimal typed interface for calling the Document Research gateway.
 
     Both ``HttpGatewayClient`` (live) and ``FakeGatewayClient`` (offline/tests)
     satisfy this protocol.  The eval runner accepts ``GatewayClient`` — it never
@@ -125,7 +125,7 @@ class GatewayClient(Protocol):
 
 
 class HttpGatewayClient:
-    """Production client that calls the Atlas gateway over HTTP.
+    """Production client that calls the Document Research gateway over HTTP.
 
     Parameters
     ----------

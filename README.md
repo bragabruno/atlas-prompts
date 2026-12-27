@@ -1,10 +1,10 @@
-# atlas-prompts
+# Document Research Prompts
 
 Prompts as code — git-tracked prompt templates, agent definitions, and the eval-gate pipeline (Gate 2) that guards every promotion to production.
 
 ## Purpose
 
-This repo owns the full prompt lifecycle for Atlas: authoring, versioning, evaluation, and promotion. No prompt reaches production without passing the eval gate. The gateway's registry is the authoritative runtime record; this repo is the authoritative source of truth for what was evaluated and why it was promoted.
+This repo owns the full prompt lifecycle for Document Research Agents: authoring, versioning, evaluation, and promotion. No prompt reaches production without passing the eval gate. The gateway's registry is the authoritative runtime record; this repo is the authoritative source of truth for what was evaluated and why it was promoted.
 
 ## Layout
 
@@ -82,7 +82,7 @@ This repo owns:
 - The `eval_runs/eval_results` schema and migrations.
 - The MLflow experiment structure and run metadata written by the eval runner.
 
-The gateway and other Atlas repos read results via MLflow or the eval_results tables; they do not own those schemas.
+The gateway and other Document Research repos read results via MLflow or the eval_results tables; they do not own those schemas.
 
 ## Development
 

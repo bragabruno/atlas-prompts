@@ -8,7 +8,7 @@ The payload shape is deliberately flat so it round-trips cleanly into
 Slack/Teams inbound webhooks and simple alert aggregators:
 
     {
-      "text": "Atlas drift alert ...",
+      "text": "Document Research drift alert ...",
       "summary": "...",
       "evaluated_at": "...",
       "versions": [{"prompt_version": ..., "alerted": ..., ...}, ...]
@@ -45,7 +45,7 @@ class WebhookAlerter:
         self, summary: str, evaluated_at: str, versions: Sequence[Mapping[str, object]]
     ) -> None:
         payload = {
-            "text": f"Atlas drift alert — {evaluated_at}",
+            "text": f"Document Research drift alert — {evaluated_at}",
             "summary": summary,
             "evaluated_at": evaluated_at,
             "versions": versions,
