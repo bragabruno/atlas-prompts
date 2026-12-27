@@ -134,7 +134,7 @@ def _run_gate(prompt_version: str, scenario: str) -> bool:
 
 def main() -> int:
     print("=" * 65)
-    print("Atlas eval gate demo — blocked-PR + rollback")
+    print("Document Research eval gate demo — blocked-PR + rollback")
     print("=" * 65)
     print()
 
